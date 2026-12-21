@@ -5,6 +5,7 @@ summary = "Persistent waypoints and death markers with custom colours, icons, an
 
 description = """
 Find your way back to important locations and your last death with a lightweight, client-side waypoint mod for Horizon.
+Multiplayer: Check your server's rules before using waypoint or HUD mods, as some servers may restrict them.
 
 ## Features
 
